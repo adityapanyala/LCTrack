@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "LC Tracker",
+  "version": "1.0.0",
+  "description": "Track LC Submissions",
+  "permissions": ["storage", "scripting", "activeTab"],
+  "host_permissions": [
+    "https://leetcode.com/*",
+    "https://68c57b068a70.ngrok-free.app/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
